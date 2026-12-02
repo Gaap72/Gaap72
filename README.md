@@ -9,6 +9,7 @@ Desarrollador en **Python y TypeScript** en Mérida, Yucatán. Construyo **asist
 | Proyecto | Qué es | Stack |
 |---|---|---|
 | [**jotape-asistente**](https://github.com/Gaap72/jotape-asistente) | Asistente de IA local con voz, memoria y control del escritorio: elige herramientas con un *router* de LLM, indexa archivos y recuerda tareas resueltas | Python · Ollama · Whisper · Piper |
+| [**pregunta-docs**](https://github.com/Gaap72/pregunta-docs) | RAG con citas al párrafo exacto sobre tus documentos: BM25 propio, `search_result` de la API de Claude y un servidor MCP con las mismas búsquedas | Python · Claude API · MCP · pytest |
 | [**job-radar**](https://github.com/Gaap72/job-radar) | Escáner de micro-tareas freelance en 5 plataformas, con puntuación por pago y competencia, pruebas y CI | Python (stdlib) · pytest · GitHub Actions |
 
 #### Mis partes en proyectos de equipo
@@ -20,6 +21,6 @@ Desarrollador en **Python y TypeScript** en Mérida, Yucatán. Construyo **asist
 
 #### Herramientas
 
-`Python` `TypeScript` `Node.js` `Express` `React` `PostgreSQL` `Prisma` `Ollama` `Claude Code` `Git` `GitHub Actions`
+`Python` `TypeScript` `Node.js` `Express` `React` `PostgreSQL` `Prisma` `Ollama` `Claude API` `MCP` `Claude Code` `Git` `GitHub Actions`
 
 📍 Mérida, Yucatán, México · Español nativo · Inglés técnico

@@ -16,6 +16,9 @@ Desarrollador de **Python y TypeScript** en Mérida, Yucatán. Construyo **asist
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
+| [**agente-tienda-mcp**](https://github.com/Gaap72/agente-tienda-mcp) | Agente de Claude que atiende y opera una tienda ficticia con herramientas reales (pedidos, stock, descuentos), las mismas herramientas como servidor MCP y evaluaciones automáticas. [Demo](https://gaap72.github.io/agente-tienda-mcp/) | Python · Claude API · MCP · SQLite |
+| [**conecta-webhooks**](https://github.com/Gaap72/conecta-webhooks) | Recibe webhooks de pagos, formularios y GitHub, verifica firmas, evita duplicados y reparte a Telegram, hojas de cálculo o correo con reintentos. [Demo](https://gaap72.github.io/conecta-webhooks/) | Python · FastAPI · SQLite · Docker |
+| [**extractor-documentos**](https://github.com/Gaap72/extractor-documentos) | Fotos o PDF de recibos y facturas convertidos en datos, con la cita y la página de cada valor en los PDF. [Demo](https://gaap72.github.io/extractor-documentos/) | TypeScript · Claude API |
 | [**jotape-asistente**](https://github.com/Gaap72/jotape-asistente) | Asistente de IA local para Windows con voz, memoria, índice de archivos y control del escritorio; 588 pruebas automáticas. | Python · Ollama · Whisper · Piper |
 | [**pregunta-docs**](https://github.com/Gaap72/pregunta-docs) | La versión en Python de pregunta-docs, con CLI y servidor MCP. | Python · Claude API · MCP |
 | [**job-radar**](https://github.com/Gaap72/job-radar) | Escáner de micro-tareas freelance en 5 plataformas con puntuación por pago y competencia, y escaneo programado en GitHub Actions. | Python (stdlib) · GitHub Actions |

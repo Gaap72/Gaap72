@@ -1,26 +1,32 @@
 ### Hola, soy Genaro 👋
 
-Desarrollador en **Python y TypeScript** en Mérida, Yucatán. Construyo **asistentes de IA, automatizaciones e integraciones de APIs**, y trabajo a diario con **Claude Code**.
+Desarrollador de **Python y TypeScript** en Mérida, Yucatán. Construyo **asistentes de IA, automatizaciones e integraciones de APIs**, con pruebas, documentación y permisos bien acotados. Trabajo a diario con agentes de programación (**Claude Code** y **Antigravity**).
 
-*Python & TypeScript developer from Mérida, Mexico. I build AI assistants, automations and API integrations.*
+**Disponible para trabajo remoto y proyectos freelance** · [Portafolio](https://gaap72.github.io/) · [apgc3961@gmail.com](mailto:apgc3961@gmail.com)
 
-#### Proyectos personales
+#### Proyectos destacados
+
+| Proyecto | Qué es | Demo y detalles |
+|---|---|---|
+| [**orquestador-ia**](https://github.com/Gaap72/orquestador-ia) | Hace trabajar en equipo a dos agentes de IA (Claude Code y Antigravity) desde un solo chat: tareas en paralelo, dependencias, revisión cruzada y panel en vivo, con sandbox y reglas de comandos. Este portafolio se mejoró con él. | Python · 127 pruebas · CI en Windows y Linux |
+| [**lector-cfdi**](https://github.com/Gaap72/lector-cfdi) | Convierte facturas mexicanas (XML CFDI 3.3 y 4.0) en resumen, CSV y Excel, con validaciones de totales, RFC y UUID duplicados. | [Demo en el navegador](https://gaap72.github.io/lector-cfdi/) |
+| [**pregunta-docs-web**](https://github.com/Gaap72/pregunta-docs-web) | Pregunta a tus documentos y recibe respuestas con citas al párrafo exacto (BM25 + `search_result` de la API de Claude), todo en el navegador. | [Demo en el navegador](https://gaap72.github.io/pregunta-docs-web/) |
+
+#### Más proyectos
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| [**jotape-asistente**](https://github.com/Gaap72/jotape-asistente) | Asistente de IA local con voz, memoria y control del escritorio: elige herramientas con un *router* de LLM, indexa archivos y recuerda tareas resueltas | Python · Ollama · Whisper · Piper |
-| [**pregunta-docs**](https://github.com/Gaap72/pregunta-docs) | RAG con citas al párrafo exacto sobre tus documentos: BM25 propio, `search_result` de la API de Claude y un servidor MCP con las mismas búsquedas | Python · Claude API · MCP · pytest |
-| [**job-radar**](https://github.com/Gaap72/job-radar) | Escáner de micro-tareas freelance en 5 plataformas, con puntuación por pago y competencia, pruebas y CI | Python (stdlib) · pytest · GitHub Actions |
-
-#### Mis partes en proyectos de equipo
-
-[**ejemplos-trabajo-en-equipo**](https://github.com/Gaap72/ejemplos-trabajo-en-equipo) reúne solo el código que escribí yo:
-- **AppIglesia**: módulos de eventos, asistencia y anuncios (backend Express + frontend React, con pruebas).
-- **Ecclesia**: módulo de geografía con el catálogo INEGI (Prisma + PostgreSQL, pruebas en tres niveles).
-- **arnes-ia**: arnés para desarrollar con Claude Code (contexto, ADR, prompts y verificaciones automáticas).
+| [**jotape-asistente**](https://github.com/Gaap72/jotape-asistente) | Asistente de IA local para Windows con voz, memoria, índice de archivos y control del escritorio; 588 pruebas automáticas. | Python · Ollama · Whisper · Piper |
+| [**pregunta-docs**](https://github.com/Gaap72/pregunta-docs) | La versión en Python de pregunta-docs, con CLI y servidor MCP. | Python · Claude API · MCP |
+| [**job-radar**](https://github.com/Gaap72/job-radar) | Escáner de micro-tareas freelance en 5 plataformas con puntuación por pago y competencia, y escaneo programado en GitHub Actions. | Python (stdlib) · GitHub Actions |
+| [**ejemplos-trabajo-en-equipo**](https://github.com/Gaap72/ejemplos-trabajo-en-equipo) | Mis partes en proyectos de equipo: módulos de backend y frontend con pruebas, y un catálogo geográfico con Prisma. | TypeScript · Express · React · Prisma |
 
 #### Herramientas
 
-`Python` `TypeScript` `Node.js` `Express` `React` `PostgreSQL` `Prisma` `Ollama` `Claude API` `MCP` `Claude Code` `Git` `GitHub Actions`
+`Python` `TypeScript` `Node.js` `Express` `React` `PostgreSQL` `Prisma` `Ollama` `Claude API` `MCP` `Claude Code` `Antigravity` `Git` `GitHub Actions`
 
 📍 Mérida, Yucatán, México · Español nativo · Inglés técnico
+
+---
+
+*Python & TypeScript developer from Mérida, Mexico. I build AI assistants, automations and API integrations, with tests, docs and tightly scoped permissions, working daily with coding agents (Claude Code and Antigravity). Open to remote work and freelance projects. Portfolio: [gaap72.github.io](https://gaap72.github.io/) · Contact: [apgc3961@gmail.com](mailto:apgc3961@gmail.com)*

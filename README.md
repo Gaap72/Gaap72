@@ -8,6 +8,7 @@ Desarrollador de **Python y TypeScript** en Mérida, Yucatán. Construyo **asist
 
 | Proyecto | Qué es | Demo y detalles |
 |---|---|---|
+| [**agenda-citas**](https://github.com/Gaap72/agenda-citas) | Citas en línea para negocios: los clientes reservan sin cuenta y el negocio lo administra desde un panel con permisos. PostgreSQL impide dos citas encimadas aunque lleguen a la vez. | [Demo en el navegador](https://gaap72.github.io/agenda-citas/) · React, Express, Prisma y PostgreSQL |
 | [**orquestador-ia**](https://github.com/Gaap72/orquestador-ia) | Hace trabajar en equipo a dos agentes de IA (Claude Code y Antigravity) desde un solo chat: tareas en paralelo, dependencias, revisión cruzada y panel en vivo, con sandbox y reglas de comandos. Este portafolio se mejoró con él. | Python · 127 pruebas · CI en Windows y Linux |
 | [**lector-cfdi**](https://github.com/Gaap72/lector-cfdi) | Convierte facturas mexicanas (XML CFDI 3.3 y 4.0) en resumen, CSV y Excel, con validaciones de totales, RFC y UUID duplicados. | [Demo en el navegador](https://gaap72.github.io/lector-cfdi/) |
 | [**pregunta-docs-web**](https://github.com/Gaap72/pregunta-docs-web) | Pregunta a tus documentos y recibe respuestas con citas al párrafo exacto (BM25 + `search_result` de la API de Claude), todo en el navegador. | [Demo en el navegador](https://gaap72.github.io/pregunta-docs-web/) |
